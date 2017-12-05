@@ -1,1 +1,1 @@
-Welcome to the ostelco-core wiki!
+* [[Manifesto|Ostelco-Manifesto]]
